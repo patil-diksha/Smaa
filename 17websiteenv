@@ -1,0 +1,60 @@
+To identify a website’s environment using a tool, you check what technologies are used behind the site—like CMS, programming language, server, analytics tools, etc.
+
+✅ What is Website Environment?
+
+👉 It refers to:
+
+Frontend (HTML, CSS, JavaScript frameworks)
+Backend (PHP, Node.js, etc.)
+CMS (WordPress, Shopify)
+Server (Apache, Nginx)
+Analytics & tracking tools
+🔧 Common Tools Used
+1. BuiltWith
+2. Wappalyzer (very popular browser extension)
+🔹 Method 1: Using Wappalyzer (Easy)
+6
+Steps:
+Install Wappalyzer (Chrome/Firefox)
+Open any website
+Click the extension icon
+
+👉 It shows:
+
+CMS (e.g., WordPress)
+Frameworks (React, Angular)
+Analytics (Google Analytics)
+Server info
+🔹 Method 2: Using BuiltWith
+5
+Steps:
+Go to BuiltWith website
+Enter URL
+Click “Lookup”
+
+👉 It provides:
+
+Hosting provider
+Backend technologies
+JavaScript libraries
+SEO & tracking tools
+🔹 Method 3: Using Command Line (Advanced)
+curl -I https://example.com
+
+👉 Checks headers like:
+
+Server type
+Content type
+🔥 Example Output (What You May Find)
+CMS → WordPress
+Server → Apache
+Analytics → Google Analytics
+Framework → React
+⚡ Why This is Useful
+Competitor analysis
+Security auditing
+SEO optimization
+Technology learning
+🎯 Exam Answer (Structured)
+
+👉 “Website environment can be identified using tools like Wappalyzer and BuiltWith, which analyze a website’s technology stack including CMS, frameworks, server, and analytics tools. These tools provide insights into frontend and backend technologies used in the website.”

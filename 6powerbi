@@ -1,0 +1,82 @@
+✅ Step-by-Step: Power BI Dashboard Design
+🟢 Step 1: Load Data
+7
+Open Power BI Desktop
+Click Get Data
+Choose source (Excel / CSV / Database)
+Click Load
+
+👉 Your dataset is now inside Power BI
+
+🟢 Step 2: Transform Data (Power Query)
+7
+Click Transform Data
+Clean data:
+Remove null values
+Rename columns
+Change data types
+Click Close & Apply
+
+👉 Ensures clean data for analysis
+
+🟢 Step 3: Create Relationships (if multiple tables)
+6
+Go to Model View
+Drag and connect tables using common fields
+
+👉 Builds proper data model
+
+🟢 Step 4: Create Visualizations
+7
+
+In Report View:
+
+Bar chart → comparison
+Line chart → trends
+Pie chart → distribution
+
+👉 Drag fields into visuals
+
+🟢 Step 5: Add KPIs / Cards
+6
+Select Card visual
+Add:
+Total Sales
+Total Users
+Profit
+
+👉 Shows key metrics clearly
+
+🟢 Step 6: Add Filters & Slicers
+6
+Add Slicer visual
+Drag fields (Date, Region, Category)
+
+👉 Makes dashboard interactive
+
+🟢 Step 7: Format Dashboard
+6
+Align visuals
+Apply theme/colors
+Add titles
+
+👉 Improves readability
+
+🟢 Step 8: Publish Dashboard
+7
+Click Publish
+Upload to Power BI Service
+Share with others
+🔥 Example Dashboard
+
+👉 Sales Dashboard:
+
+Total Sales (Card)
+Sales by Region (Bar Chart)
+Trend Over Time (Line Chart)
+Filters (Region, Date)
+⚡ Key Features
+Drag-and-drop interface
+Real-time updates (with refresh)
+Interactive filtering
+Strong data modeling

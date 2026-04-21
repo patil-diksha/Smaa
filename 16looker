@@ -1,0 +1,82 @@
+Designing a Real-Time Dashboard using Looker Studio (with inbuilt dataset)
+🔹 What is Looker Studio?
+
+👉 Looker Studio (formerly Google Data Studio) is a free dashboard tool used to:
+
+Create interactive reports
+Visualize real-time data
+Connect to multiple data sources
+🔹 Steps to Create Dashboard (Using Sample Data)
+🟢 1. Open Looker Studio & Create Report
+6
+Go to Looker Studio
+Click “Blank Report”
+🟢 2. Use Inbuilt Sample Dataset
+7
+
+Choose any built-in source like:
+
+Google Analytics Sample Data
+Google Ads Sample Data
+BigQuery Public Dataset
+
+👉 No need to upload your own dataset
+
+🟢 3. Add Charts to Dashboard
+7
+
+Add:
+
+📊 Bar Chart → Users by country
+📈 Time Series → Traffic over time
+🔢 Scorecards → Total users, sessions
+🟢 4. Enable Real-Time Data
+5
+Add Date Range Control
+Set Auto-refresh (e.g., every 1 minute)
+
+👉 This makes the dashboard “real-time”
+
+🟢 5. Add Filters & Controls
+6
+
+Add:
+
+Dropdown filter (country/platform)
+Search filter
+Date selector
+
+👉 Makes dashboard interactive
+
+🟢 6. Customize Dashboard Design
+6
+Apply theme/colors
+Add titles
+Arrange layout
+🟢 7. Share Dashboard
+5
+Click Share
+Generate link
+Set permissions (view/edit)
+🔥 Example Dashboard (What You Can Build)
+
+👉 Social Media Dashboard:
+
+Total Likes 👍
+Comments 💬
+Engagement over time 📈
+Platform-wise performance 📊
+⚡ Key Features
+Real-time updates
+Interactive filters
+Multiple data sources
+Easy sharing
+🎯 Exam Answer (Perfect)
+
+👉 “To design a real-time dashboard using Looker Studio, a report is created using an inbuilt sample dataset such as Google Analytics. Various visualizations like charts and scorecards are added, along with filters and date controls. Auto-refresh is enabled to ensure real-time updates, and the dashboard is customized and shared for analysis.”
+
+💼 Pro Tip (For Viva)
+
+If asked “Why Looker Studio?”, say:
+
+👉 “It provides real-time visualization, easy integration with Google services, and interactive dashboards without coding.”

@@ -1,0 +1,79 @@
+Step-by-Step: Tableau Dashboard Design
+🟢 Step 1: Connect to Data
+6
+Open Tableau
+Click Connect → Excel / CSV
+Select dataset
+Click Open
+
+👉 Data is loaded into Tableau
+
+🟢 Step 2: Prepare & Clean Data
+6
+Check data types (string, number, date)
+Rename columns if needed
+Remove null values
+
+👉 Tableau automatically splits:
+
+Dimensions (categorical)
+Measures (numerical)
+🟢 Step 3: Create Worksheets (Charts)
+7
+Go to a Worksheet
+Drag fields:
+Rows → Category
+Columns → Sales
+Choose chart type:
+Bar chart
+Line chart
+Pie chart
+
+👉 Create multiple sheets (1 chart per sheet)
+
+🟢 Step 4: Add Filters
+6
+Drag field to Filters shelf
+Show filter on screen
+
+👉 Example:
+
+Region filter
+Date filter
+🟢 Step 5: Create Dashboard
+8
+Click New Dashboard
+Drag worksheets into dashboard
+Arrange layout
+
+👉 Combine multiple charts
+
+🟢 Step 6: Add Interactivity
+6
+Enable Filter Actions
+Click one chart → updates others
+
+👉 Makes dashboard dynamic
+
+🟢 Step 7: Format Dashboard
+7
+Add titles
+Adjust colors
+Align charts neatly
+🟢 Step 8: Publish / Share
+7
+Publish to Tableau Server / Public
+Export as PDF/Image
+🔥 Example Dashboard
+
+👉 Sales Dashboard:
+
+Total Sales
+Sales by Category
+Trend over time
+Region filter
+⚡ Key Features
+Drag-and-drop interface
+Highly interactive dashboards
+Strong visualization capabilities
+Real-time updates (with live data)

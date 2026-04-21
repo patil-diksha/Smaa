@@ -1,0 +1,87 @@
+✅ What is NodeXL?
+
+NodeXL is an Excel add-in used for:
+
+Network visualization
+Social media analysis (Twitter, YouTube, etc.)
+Graph metrics (centrality, clusters)
+🔹 Steps to Visualize Network in NodeXL
+🟢 1. Open NodeXL in Excel
+4
+Open Excel → Go to NodeXL tab
+Open a NodeXL Workbook
+
+👉 You’ll see sheets like:
+
+Edges
+Vertices
+🟢 2. Enter Network Data
+5
+📄 Edges Sheet
+Vertex 1    Vertex 2
+Alice       Bob
+Bob         Charlie
+Alice       Charlie
+
+👉 Defines relationships
+
+📄 Vertices Sheet (optional)
+Vertex    Label
+Alice     A
+Bob       B
+Charlie   C
+
+👉 Defines node properties
+
+🟢 3. Create Graph
+6
+Go to NodeXL tab
+Click “Show Graph”
+
+👉 Graph will appear in the Graph Pane
+
+🟢 4. Apply Layout
+5
+
+Choose layout:
+
+Fruchterman-Reingold
+Circular
+Grid
+
+👉 Improves readability of the network
+
+🟢 5. Customize Graph
+5
+Size nodes by degree
+Color nodes by group
+Add labels
+🟢 6. Run Network Analysis
+8
+
+Go to:
+
+Graph Metrics
+Calculate:
+Degree
+Betweenness centrality
+Clusters
+🟢 7. Export Graph
+5
+Export as:
+Image (PNG, JPG)
+Excel report
+🔥 Example Use Case
+
+👉 Social media network:
+
+Users → Nodes
+Mentions/Replies → Edges
+⚡ Key Concepts
+Vertex (Node) → user/entity
+Edge → connection
+Degree → number of links
+Centrality → importance
+🎯 Exam Answer (Structured)
+
+👉 “To visualize a network using NodeXL, data is entered into edges and vertices sheets in Excel, the graph is generated using the ‘Show Graph’ option, layouts are applied for clarity, and metrics like centrality and clustering are calculated. The final network can be customized and exported.”

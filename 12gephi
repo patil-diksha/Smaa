@@ -1,0 +1,64 @@
+Steps to Visualize Network in Gephi
+🟢 1. Prepare Data (Nodes & Edges)
+6
+
+You need two files:
+
+📄 Nodes.csv
+Id,Label
+1,Alice
+2,Bob
+3,Charlie
+📄 Edges.csv
+Source,Target,Type
+1,2,Undirected
+2,3,Undirected
+1,3,Undirected
+
+👉 Nodes = people/entities
+👉 Edges = connections
+
+🟢 2. Import Data into Gephi
+6
+Open Gephi
+Go to Data Laboratory
+Import:
+Nodes file
+Edges file
+🟢 3. Generate Network Graph
+6
+Switch to Overview tab
+Apply layout (e.g., ForceAtlas2)
+👉 This arranges nodes visually
+🟢 4. Style the Graph
+7
+Change node size → based on degree
+Change color → based on communities
+Adjust labels
+🟢 5. Run Network Analysis
+6
+
+Go to Statistics panel:
+
+Degree centrality
+Modularity (community detection)
+Average path length
+🟢 6. Export Visualization
+6
+Go to Preview tab
+Export as:
+PNG
+PDF
+SVG
+🔥 Example Use Cases
+📱 Social media network (followers, mentions)
+🌐 Website link structure
+👥 Organizational relationships
+⚡ Key Concepts
+Node → entity (user, page)
+Edge → relationship (follow, link)
+Degree → number of connections
+Centrality → importance of node
+🎯 Exam Answer (Structured)
+
+👉 “To visualize a network using Gephi, data is prepared in nodes and edges format, imported into the tool, and visualized using layout algorithms such as ForceAtlas2. Styling and statistical analysis like degree centrality and modularity are applied to understand network structure, and the final graph is exported.”
